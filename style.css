@@ -1,0 +1,126 @@
+
+.Que{
+    font-size:20px;
+    color:#0D47A1;
+}
+
+label{
+    font-size:18px;
+    cursor:pointer;
+    margin-left:5px;
+}
+
+.bg-container{
+    background-color:#FFFFFF;
+    width:80%;
+    margin:30px auto;
+    padding:25px;
+    border-radius:15px;
+    border: 2px solid rgba(135, 207, 235, 0.521);
+}
+
+.bg-container h1{
+    text-align:center;
+    color:#1565C0;
+    margin-bottom:25px;
+}
+
+.question{
+    background:#E3F2FD;
+    border-left:6px solid #1976D2;
+    padding:15px;
+    margin:18px 0;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.question:hover{
+    background:#BBDEFB;
+    transform:translateY(-5px);
+}
+
+.question input{
+    margin-top:10px;
+}
+
+.Btn{
+    display:block;
+    margin:25px auto;
+    width:150px;
+    height:45px;
+    background:#1976D2;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.Btn:hover{
+    background:#0D47A1;
+    transform:scale(1.05);
+}
+
+.StartBtn{
+    margin-top:20px;
+    width:150px;
+    height:45px;
+    background:#43A047;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.StartBtn:hover{
+    background:#2E7D32;
+    transform:scale(1.08);
+}
+
+.WelcomeCard{
+    text-align:center;
+    background: rgba(135, 207, 235, 0.244);
+    padding:30px;
+    border-radius:18px;
+    margin-top:80px;
+    border: 2px solid blue;
+}
+
+.WelcomeCard h1{
+    color:#1565C0;
+}
+
+.WelcomeCard img{
+    border-radius:10px;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+
+.welcome-container{
+    display:flex;
+    justify-content:center;
+}
+
+.Result{
+    text-align: center;
+    font-size: 20px;
+    color:#2E7D32;
+    font-weight: bold;
+    background-color: #E8F5E9;
+    height: auto;
+    width: auto;
+    margin: 30px auto;
+    width: fit-content;
+    border-radius: 10px;
+    border:2px solid green;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+input{
+    height: 15px;
+}
+

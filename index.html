@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="welcome-container">
+        <div id="welcome" class="WelcomeCard">
+        <h1>Welcome to Quiz 🎯</h1>
+        <img src="https://cdn.pixabay.com/photo/2024/10/31/10/08/quiz-time-9163843_1280.jpg" height="90" width="100"><br>
+        <button onclick="startQuiz()" class="StartBtn">Start Quiz</button>
+        </div>
+    </div>
+    <div id="quiz" style="display: none;">
+        <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6">
+                <div class="bg-container">
+                    <h1>Think. Answer. Score. 🎯</h1>
+                    <form>
+                    <div class="question">
+                        <h3 class="Que">1.Which is used for styling the web pages?</h3>
+                        <input type="radio" name="q1" value="HTML"><label>HTML</label><br>
+                        <input type="radio" name="q1" value="Css"><label>Css</label><br>
+                        <input type="radio" name="q1" value="Javascript"><label>Javascript</label><br>
+                        <input type="radio" name="q1" value="Python"><label>Python</label><br>
+                    </div>
+                    <div class="question">
+                        <h3 class="Que">2.Which tag is used for hyperlinks?</h3>
+                        <input type="radio" name="q2" value="img"><label>img</label><br>
+                        <input type="radio" name="q2" value="a"><label>a</label><br>
+                        <input type="radio" name="q2" value="link"><label>link</label><br>
+                        <input type="radio" name="q2" value="p"><label>p</label><br>
+                    </div>
+                    <div class="question">
+                        <h3 class="Que">3.Which symbol is used for comments in Javascript</h3>
+                        <input type="radio" name="q3" value="html"><label>&lt;!-- --&gt;</label><br>
+                        <input type="radio" name="q3" value="python"><label>##</label><br>
+                        <input type="radio" name="q3" value="js"><label>//</label><br>
+                        <input type="radio" name="q3" value="none"><label>**</label><br>
+                    </div>
+                    <div class="question">
+                        <h3 class="Que">4.Select all programming languages</h3>
+                        <input type="checkbox" name="q4" value="python"><label>Python</label><br>
+                        <input type="checkbox" name="q4" value="c"><label>C</label><br>
+                        <input type="checkbox" name="q4" value="html"><label>HTML</label><br>
+                        <input type="checkbox" name="q4" value="java"><label>Java</label><br>
+                    </div>
+                    <div class="question">
+                        <h3 class="Que">5.Which method is used to print output in Javascript</h3>
+                        <input type="radio" name="q5" value="print"><label>print()</label><br>
+                        <input type="radio" name="q5" value="console"><label>console.log()</label><br>
+                        <input type="radio" name="q5" value="display"><label>display()</label><br>
+                        <input type="radio" name="q5" value="echo"><label>echo()</label><br>
+                    </div>
+                    <button class="Btn" type="button" onclick="CheckQuiz()">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+        <p id="result" class="Result" style="display: none;"></p>
+    
+
+    <script>
+        function startQuiz() {
+            document.getElementById("welcome").style.display = "none";
+            document.getElementById("quiz").style.display = "block";
+            document.getElementById("result").style.display = "none";
+        }
+        function CheckQuiz(){
+            let score=0;
+            let q1=document.querySelector('input[name="q1"]:checked');
+            if(q1 && q1.value==="Css"){
+                score+=1;
+            }
+
+            let q2=document.querySelector('input[name="q2"]:checked');
+            if(q2 && q2.value==="a"){
+                score+=1;
+            }
+
+            let q3=document.querySelector('input[name="q3"]:checked');
+            if(q3 && q3.value==="js"){
+                score+=1;
+            }
+
+            let python = document.querySelector('input[value="python"]:checked');
+            let c = document.querySelector('input[value="c"]:checked');
+            let java = document.querySelector('input[value="java"]:checked');
+            let html = document.querySelector('input[value="html"]:checked');
+
+            if (python && c && java && !html) {
+            score+=1;
+            }
+
+            let q5=document.querySelector('input[name="q5"]:checked');
+            if(q5 && q5.value==="console"){
+                score+=1;
+            }
+
+            document.getElementById("result").style.display = "block";
+            document.getElementById("welcome").style.display = "none";
+            document.getElementById("quiz").style.display = "none";
+            if (score === 5) {
+            document.getElementById("result").innerHTML =
+            "🏆 Excellent! You scored 5/5. Perfect score!";
+            }
+            else if (score >= 3) {
+            document.getElementById("result").innerHTML =
+            "😊 Good Job! You scored  " + score + "/5";
+            }
+            else {
+            document.getElementById("result").innerHTML =
+            "📚 Keep Practicing! You scored  " + score + "/5";
+            }
+        }
+    </script>
+
+</body>
+</html>
